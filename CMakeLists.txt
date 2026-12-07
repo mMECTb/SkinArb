@@ -8,6 +8,7 @@ find_package(Qt6 REQUIRED COMPONENTS Core Network Quick)
 
 add_executable(SkinArb
     src/main.cpp
+    src/core/ProfitCalculator.cpp
 )
 
 target_link_libraries(SkinArb PRIVATE Qt6::Core Qt6::Network Qt6::Quick)
