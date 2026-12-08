@@ -8,6 +8,8 @@ find_package(Qt6 REQUIRED COMPONENTS Core Network Quick)
 
 add_executable(SkinArb
     src/main.cpp
+    src/network/HttpClient.cpp
+    src/network/RateLimiter.cpp
     src/core/ProfitCalculator.cpp
 )
 
