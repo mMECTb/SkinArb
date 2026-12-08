@@ -9,7 +9,7 @@ struct Fees
 class ProfitCalculator
 {
 public:
-    explicit ProfitCalculator(Fees fees) : m_fees(fees) {}
+    explicit ProfitCalculator(Fees fees);
     double profit(double buyPrice, double sellPrice) const;
     double profitPercent(double buyPrice, double sellPrice) const;
 
